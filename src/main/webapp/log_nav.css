@@ -1,4 +1,11 @@
 @charset "UTF-8";
+
+body{
+	    background: linear-gradient(135deg, #0f001f 0%, #1a0038 50%, #28004d 100%);
+    background-attachment: fixed;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
 /* ===============================
    NAVBAR
    =============================== */
@@ -52,18 +59,19 @@
 /* ===============================
    LOGIN PAGE
    =============================== */
+
 .login-box {
     max-width: 400px;
     margin: 6rem auto;
     padding: 3rem 3.5rem;
-    background: rgba(45, 30, 100, 0.08);
-    backdrop-filter: blur(36px) saturate(190%);
+    background: rgba(45, 30, 100, 0.85); /* fond sombre et net */
     border-radius: 28px;
-    border: 1px solid rgba(220, 200, 255, 0.14);
-    box-shadow: 0 30px 80px -20px rgba(0,0,0,0.6), inset 0 1px 2px rgba(255,255,255,0.08);
+    border: 1px solid rgba(120, 100, 180, 0.4);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
     text-align: center;
+    color: #f8f5ff;
 }
-
+/* Titre */
 .login-box h2 {
     font-size: 2.2rem;
     margin-bottom: 2.5rem;
@@ -73,14 +81,15 @@
     color: transparent;
 }
 
+/* Inputs */
 .login-box input[type="text"],
 .login-box input[type="password"] {
     width: 100%;
     padding: 16px 20px;
     margin-bottom: 1.6rem;
-    border-radius: 18px;
-    border: 1px solid rgba(200,180,255,0.25);
-    background: rgba(60,45,120,0.22);
+    border-radius: 14px;
+    border: 1px solid rgba(200,180,255,0.35);
+    background: rgba(40, 30, 70, 0.9);
     color: #fff;
     font-size: 1rem;
     transition: all 0.3s ease;
@@ -88,12 +97,13 @@
 
 .login-box input:focus {
     border-color: #c4b5fd;
-    background: rgba(70,55,140,0.32);
-    box-shadow: 0 0 0 4px rgba(196,181,253,0.28);
+    background: rgba(55, 45, 100, 0.95);
+    box-shadow: 0 0 0 4px rgba(196,181,253,0.3);
     outline: none;
     transform: translateY(-2px);
 }
 
+/* Bouton */
 .login-box button {
     width: 100%;
     padding: 16px 0;
@@ -105,24 +115,61 @@
     background: linear-gradient(90deg, #a78bfa, #c4b5fd, #a78bfa);
     background-size: 200% 100%;
     cursor: pointer;
-    box-shadow: 0 12px 40px rgba(167, 139, 250, 0.42);
+    box-shadow: 0 12px 40px rgba(167, 139, 250, 0.5);
     transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .login-box button:hover {
     transform: translateY(-4px);
-    box-shadow: 0 25px 60px rgba(167, 139, 250, 0.55);
+    box-shadow: 0 25px 60px rgba(167, 139, 250, 0.6);
     background-position: right center;
 }
 
+/* Messages d'erreur */
 .login-box .error {
     margin-top: 1.5rem;
     padding: 12px 16px;
     border-radius: 14px;
     color: #fee2e2;
-    background: rgba(239, 68, 68, 0.18);
-    border: 1px solid rgba(239,68,68,0.35);
-    box-shadow: 0 12px 35px rgba(239,68,68,0.25);
+    background: rgba(239, 68, 68, 0.25);
+    border: 1px solid rgba(239,68,68,0.5);
+    box-shadow: 0 12px 35px rgba(239,68,68,0.3);
     font-weight: 600;
     text-align: center;
+}
+
+/* Message de succès (déconnexion) */
+.login-box .success {
+    margin-top: 1.5rem;
+    padding: 12px 16px;
+    border-radius: 14px;
+    color: #d1fae5;
+    background: rgba(72, 187, 120, 0.25);
+    border: 1px solid rgba(72,187,120,0.5);
+    box-shadow: 0 12px 35px rgba(72,187,120,0.3);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Responsive pour mobile */
+@media (max-width: 500px) {
+    .login-box {
+        margin: 4rem 1rem;
+        padding: 2.5rem 2rem;
+    }
+
+    .login-box h2 {
+        font-size: 2rem;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+        padding: 14px 16px;
+        font-size: 0.95rem;
+    }
+
+    .login-box button {
+        padding: 14px 0;
+        font-size: 1rem;
+    }
 }

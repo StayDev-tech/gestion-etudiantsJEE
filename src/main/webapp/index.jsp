@@ -2,6 +2,13 @@
 <%@ page import="java.sql.*" %>
 <%@ page import="connexion.connexionDB" %>
 <%@ page import="java.util.ArrayList" %>
+
+<%
+response.setHeader("Cache-Control", "no-cache, no-store, must-revalidate"); // HTTP 1.1
+response.setHeader("Pragma", "no-cache"); // HTTP 1.0
+response.setDateHeader("Expires", 0); // Proxies
+%>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
